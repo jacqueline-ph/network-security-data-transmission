@@ -23,7 +23,7 @@ Cisco Packet Tracer · VirtualBox · Ubuntu Server · Kali Linux · Nmap · Wire
 - Recommended firewall, key-based SSH, and HTTPS/SFTP
 
 ## Screenshots
-![Nmap scan — open ports 22 and 80](nmap-port-scan.png)
+![Nmap scan — open ports 22 and 80](nmap-port-scan%20%284%29.png)
 ![Wireshark — SSH traffic encrypted](wireshark-ssh-encrypted.png)
 ![Wireshark — FTP credentials in plain text](ftp-password-plaintext.png)
 
